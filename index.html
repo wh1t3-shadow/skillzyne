@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skill Giant — Master corporate excellence and career soft skills. Learn professional CV writing, executive communication, public speaking, interview mastery, and workplace leadership." />
+  <title>Skill Giant — Corporate Skills &amp; Career Mastery</title>
+
+  <!-- Premium Font Pairing: Plus Jakarta Sans (Display/Headings) + Inter (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Mobile 3-Line Menu Button (Left Side on Mobile) -->
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#home" class="brand" aria-label="Skill Giant Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="8" fill="url(#brandGrad)" />
+            <path d="M17.5 10.2C16.8 9.4 15.6 9 14.1 9C11.9 9 10.4 10.1 10.4 11.7C10.4 13.4 11.9 14.1 14.2 14.6C16.5 15.1 18 15.9 18 17.6C18 19.4 16.3 20.5 13.9 20.5C12.1 20.5 10.6 19.9 9.7 18.8" stroke="#FBFBFB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6F2DBD" />
+                <stop offset="1" stop-color="#A663CC" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Skill<span>Zyne</span></span>
+      </a>
+
+      <!-- Desktop Pill Nav / Mobile Vertical Rounded Card Tray -->
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <div class="mobile-tray-head">
+          <span class="mobile-tray-title">Menu</span>
+          <button type="button" class="mobile-tray-close" id="trayClose" aria-label="Close menu">×</button>
+        </div>
+
+        <a href="#home" class="nav-link active">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </span>
+          <span>Home</span>
+        </a>
+        <a href="#categories" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+          </span>
+          <span>Categories</span>
+        </a>
+        <a href="#courses" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          </span>
+          <span>Courses</span>
+        </a>
+        <a href="#why-us" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span>Why Us</span>
+        </a>
+        <a href="#mentors" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span>Mentors</span>
+        </a>
+        <a href="#reviews" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </span>
+          <span>Reviews</span>
+        </a>
+        <a href="#contact" class="nav-link">
+          <span class="nav-item-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </span>
+          <span>Contact</span>
+        </a>
+
+        <div class="mobile-tray-actions">
+          <a href="#contact" class="btn btn-ghost-light btn-sm btn-block mobile-tray-link">Sign In</a>
+          <a href="#courses" class="btn btn-primary btn-sm btn-block mobile-tray-link">Get Started</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-ghost-light btn-sm hide-mobile">Sign In</a>
+        <a href="#courses" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+    </div>
+  </header>
+  <!-- Mobile Drawer Backdrop -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home" aria-label="Hero section">
+      <!-- Dynamic Hero Background Image Layer -->
+      <div class="hero-bg" id="heroBg" role="img" aria-label="Modern minimalist online learning studio background"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <!-- Luxury Decorative Animated Shapes -->
+      <div class="hero-dot-grid" aria-hidden="true"></div>
+      <div class="hero-deco deco-ring" aria-hidden="true"></div>
+      <div class="hero-deco deco-orb" aria-hidden="true"></div>
+      <div class="hero-deco deco-square" aria-hidden="true"></div>
+      <svg class="hero-deco deco-sparkle deco-sparkle-1" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+      <svg class="hero-deco deco-sparkle deco-sparkle-2" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Corporate Excellence &amp; Career Mastery Platform
+          </div>
+
+          <h1 class="hero-title">
+            Speak With Confidence, <br />
+            Lead Your <span class="gradient-text">Corporate Career</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Master professional CV writing, executive communication, interview strategy, and workplace etiquette—taught by corporate leaders to help you stand out and get promoted faster.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#courses" class="btn btn-primary btn-lg">
+              Explore Courses
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">
+              Book Free Consultation
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Platform highlights">
+            <div class="stat-item">
+              <strong class="stat-num">12,500+</strong>
+              <span class="stat-label">Active Learners</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-num">45+</strong>
+              <span class="stat-label">Practical Courses</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-num">4.9★</strong>
+              <span class="stat-label">Average Rating</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-num">94%</strong>
+              <span class="stat-label">Career Success</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Pop-Out Teacher Emerging from Shape -->
+        <div class="hero-visual hero-stage" aria-label="Lead corporate trainer welcoming learners at Skill Giant">
+          <!-- Rotating Orbit Ring -->
+          <div class="teacher-orbit-ring" aria-hidden="true"></div>
+          <!-- Offset Secondary Shape -->
+          <div class="teacher-shape-accent" aria-hidden="true"></div>
+          <!-- Floating Small Geometric Accents -->
+          <span class="stage-dot stage-dot-1" aria-hidden="true"></span>
+          <span class="stage-dot stage-dot-2" aria-hidden="true"></span>
+          <span class="stage-pill-deco" aria-hidden="true"></span>
+
+          <!-- Main Purple Portal Shape + Pop-Out Teacher Cutout -->
+          <div class="teacher-popout-wrap">
+            <div class="teacher-shape-bg" aria-hidden="true"></div>
+            <img src="assets/images/hero-teacher.png" alt="Skill Giant Lead Corporate Trainer" class="teacher-cutout" />
+          </div>
+
+          <!-- Staggered Luxury Floating Badges -->
+          <div class="hero-mini-badge hero-badge-top">
+            <span class="live-status-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Live Coaching</strong>
+              <span>CV &amp; Mock Interviews</span>
+            </div>
+          </div>
+
+          <div class="hero-mini-badge hero-badge-bottom">
+            <span class="mini-badge-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </span>
+            <div>
+              <strong>4.9 / 5.0 Rating</strong>
+              <span>12,500+ Happy Learners</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Built-in Hero Background Image Upload / Switcher System -->
+      <div class="hero-bg-tool">
+        <button type="button" class="bg-tool-btn" id="bgToolToggle" aria-expanded="false" aria-controls="bgToolPanel">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+          Change Background
+        </button>
+        <div class="bg-tool-panel" id="bgToolPanel" hidden>
+          <p class="bg-tool-title">Hero Background Image</p>
+          <label class="bg-upload-label" for="heroBgFile">
+            <span>Upload Image from Computer</span>
+            <input type="file" id="heroBgFile" accept="image/*" hidden />
+          </label>
+          <div class="bg-url-row">
+            <input type="url" id="heroBgUrl" placeholder="Or paste an image URL..." aria-label="Background image URL" />
+            <button type="button" class="btn btn-primary btn-xs" id="applyBgUrl">Apply</button>
+          </div>
+          <button type="button" class="bg-reset-btn" id="resetHeroBg">Reset to Default Image</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSE CATEGORIES ===================== -->
+    <section class="section section-light" id="categories">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Skill Tracks</span>
+          <h2 class="section-title">Choose Your <span class="text-purple">Career Skill</span></h2>
+          <p class="section-subtitle">
+            Pick any corporate skill area below to explore practical programs built for job seekers, executives, and future leaders.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <button type="button" class="category-card" data-category-jump="cv">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>CV &amp; Resume Writing</h3>
+              <p>Create ATS-friendly resumes, compelling cover letters, and standout LinkedIn profiles.</p>
+              <span class="category-count">8 Courses →</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="speaking">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>Communication &amp; Speaking</h3>
+              <p>Master articulation, body language, storytelling, and confident stage presence.</p>
+              <span class="category-count">10 Courses →</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="interview">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>Interview Mastery</h3>
+              <p>Answer behavioral questions with clarity, impress hiring panels, and negotiate salary.</p>
+              <span class="category-count">7 Courses →</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="leadership">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>Leadership &amp; Management</h3>
+              <p>Lead high-performing teams, manage conflict, and build executive decision-making skills.</p>
+              <span class="category-count">6 Courses →</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="office">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>Corporate Presentations</h3>
+              <p>Write crisp business emails, design boardroom decks, and run productive meetings.</p>
+              <span class="category-count">8 Courses →</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="etiquette">
+            <span class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <div class="category-body">
+              <h3>Corporate Etiquette</h3>
+              <p>Elevate workplace professionalism, networking confidence, and executive personal branding.</p>
+              <span class="category-count">6 Courses →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSES WITH CATEGORY FILTER ===================== -->
+    <section class="section section-tinted" id="courses">
+      <div class="container">
+        <div class="section-header row-between">
+          <div>
+            <span class="section-eyebrow">Featured Programs</span>
+            <h2 class="section-title">Master <span class="text-purple">Corporate Skills</span></h2>
+          </div>
+          <p class="course-count-label" id="courseCountLabel" aria-live="polite">Showing 6 courses</p>
+        </div>
+
+        <!-- Category Filter Carousel -->
+        <div class="filter-carousel-wrap">
+          <button type="button" class="filter-arrow filter-arrow-prev" id="filterPrev" aria-label="Scroll categories left" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter courses by category">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Courses</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="cv">CV Writing</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="speaking">Communication</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="interview">Interviews</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="leadership">Leadership</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="office">Presentations</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="etiquette">Etiquette</button>
+          </div>
+
+          <button type="button" class="filter-arrow filter-arrow-next" id="filterNext" aria-label="Scroll categories right">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <!-- Course Grid -->
+        <div class="course-grid" id="courseGrid">
+          <!-- Course 1 -->
+          <article class="course-card" data-category="cv" data-title="Professional CV &amp; Resume Writing Masterclass" data-price="$49" data-duration="14 Hours" data-mentor="Farhan Chowdhury">
+            <div class="course-thumb">
+              <img src="assets/images/course-business.jpg" alt="Professional CV &amp; Resume Writing Masterclass" loading="lazy" />
+              <span class="course-badge">CV Writing</span>
+              <span class="course-rating-badge">★ 4.9</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>18 Lessons</span>
+                <span>•</span>
+                <span>14 Hours</span>
+                <span>•</span>
+                <span>Job-Ready</span>
+              </div>
+              <h3 class="course-title">Professional CV &amp; Resume Writing Masterclass</h3>
+              <p class="course-desc">Write recruiter-winning, ATS-optimized resumes, cover letters, and executive LinkedIn profiles that land interviews.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-1.jpg" alt="Farhan Chowdhury" class="mini-avatar" />
+                <span>Farhan Chowdhury</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$49</strong>
+                  <span class="price-old">$89</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card" data-category="speaking" data-title="Art of Speaking &amp; Executive Communication" data-price="$69" data-duration="22 Hours" data-mentor="Tasnim Jahan">
+            <div class="course-thumb">
+              <img src="assets/images/course-uiux.jpg" alt="Art of Speaking &amp; Executive Communication" loading="lazy" />
+              <span class="course-badge">Communication</span>
+              <span class="course-rating-badge">★ 5.0</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>28 Lessons</span>
+                <span>•</span>
+                <span>22 Hours</span>
+                <span>•</span>
+                <span>All Levels</span>
+              </div>
+              <h3 class="course-title">Art of Speaking &amp; Executive Communication</h3>
+              <p class="course-desc">Develop vocal clarity, confident posture, active listening, and persuasive speaking for meetings and stages.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-2.jpg" alt="Tasnim Jahan" class="mini-avatar" />
+                <span>Tasnim Jahan</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$69</strong>
+                  <span class="price-old">$115</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card" data-category="interview" data-title="Corporate Interview &amp; Salary Negotiation" data-price="$59" data-duration="16 Hours" data-mentor="Farhan Chowdhury">
+            <div class="course-thumb">
+              <img src="assets/images/course-marketing.jpg" alt="Corporate Interview &amp; Salary Negotiation" loading="lazy" />
+              <span class="course-badge">Interviews</span>
+              <span class="course-rating-badge">★ 4.9</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>20 Lessons</span>
+                <span>•</span>
+                <span>16 Hours</span>
+                <span>•</span>
+                <span>Practical</span>
+              </div>
+              <h3 class="course-title">Corporate Interview &amp; Salary Negotiation</h3>
+              <p class="course-desc">Master the STAR method, handle tough panel questions with calm authority, and negotiate better compensation.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-1.jpg" alt="Farhan Chowdhury" class="mini-avatar" />
+                <span>Farhan Chowdhury</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$59</strong>
+                  <span class="price-old">$99</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card" data-category="leadership" data-title="Modern Leadership &amp; Team Management" data-price="$79" data-duration="24 Hours" data-mentor="Farhan Chowdhury">
+            <div class="course-thumb">
+              <img src="assets/images/course-ai.jpg" alt="Modern Leadership &amp; Team Management" loading="lazy" />
+              <span class="course-badge">Leadership</span>
+              <span class="course-rating-badge">★ 4.9</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>26 Lessons</span>
+                <span>•</span>
+                <span>24 Hours</span>
+                <span>•</span>
+                <span>Executive</span>
+              </div>
+              <h3 class="course-title">Modern Leadership &amp; Team Management</h3>
+              <p class="course-desc">Inspire teams, delegate effectively, resolve workplace conflict, and build high-trust corporate culture.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-1.jpg" alt="Farhan Chowdhury" class="mini-avatar" />
+                <span>Farhan Chowdhury</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$79</strong>
+                  <span class="price-old">$129</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 5 -->
+          <article class="course-card" data-category="office" data-title="Business Emails &amp; Boardroom Presentations" data-price="$55" data-duration="18 Hours" data-mentor="Tasnim Jahan">
+            <div class="course-thumb">
+              <img src="assets/images/course-web.jpg" alt="Business Emails &amp; Boardroom Presentations" loading="lazy" />
+              <span class="course-badge">Presentations</span>
+              <span class="course-rating-badge">★ 4.8</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>24 Lessons</span>
+                <span>•</span>
+                <span>18 Hours</span>
+                <span>•</span>
+                <span>Workplace</span>
+              </div>
+              <h3 class="course-title">Business Emails &amp; Boardroom Presentations</h3>
+              <p class="course-desc">Write sharp, persuasive emails and structure clean executive slide decks that win instant buy-in.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-2.jpg" alt="Tasnim Jahan" class="mini-avatar" />
+                <span>Tasnim Jahan</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$55</strong>
+                  <span class="price-old">$95</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 6 -->
+          <article class="course-card" data-category="etiquette" data-title="Corporate Etiquette &amp; Personal Branding" data-price="$45" data-duration="12 Hours" data-mentor="Tasnim Jahan">
+            <div class="course-thumb">
+              <img src="assets/images/course-video.jpg" alt="Corporate Etiquette &amp; Personal Branding" loading="lazy" />
+              <span class="course-badge">Etiquette</span>
+              <span class="course-rating-badge">★ 4.9</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta-row">
+                <span>16 Lessons</span>
+                <span>•</span>
+                <span>12 Hours</span>
+                <span>•</span>
+                <span>Career</span>
+              </div>
+              <h3 class="course-title">Corporate Etiquette &amp; Personal Branding</h3>
+              <p class="course-desc">Polish your professional presence, meeting manners, networking agility, and long-term career reputation.</p>
+              <div class="course-mentor-row">
+                <img src="assets/images/mentor-2.jpg" alt="Tasnim Jahan" class="mini-avatar" />
+                <span>Tasnim Jahan</span>
+              </div>
+              <div class="course-footer">
+                <div class="price-box">
+                  <strong class="price-current">$45</strong>
+                  <span class="price-old">$79</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US (LIGHT FLOATING CARDS) ===================== -->
+    <section class="section section-dark" id="why-us">
+      <div class="dark-orb dark-orb-1" aria-hidden="true"></div>
+      <div class="dark-orb dark-orb-2" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header center light-text">
+          <span class="section-eyebrow eyebrow-light">Why Choose Us</span>
+          <h2 class="section-title">Why Professionals Choose <span class="text-lavender">Skill Giant</span></h2>
+          <p class="section-subtitle">
+            Built by HR leaders and corporate trainers—designed to sharpen how you write, speak, present, and lead at work.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </span>
+            <h3>Proven CV Templates</h3>
+            <p>Access ready-to-use ATS-friendly resume and cover letter frameworks reviewed by real recruiters.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Verified Certificates</h3>
+            <p>Earn a shareable corporate training credential to elevate your LinkedIn profile and job applications.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </span>
+            <h3>1-on-1 Feedback</h3>
+            <p>Receive personalized reviews on your CV, mock interview recordings, and executive communication style.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <h3>Lifetime Access</h3>
+            <p>Enroll once and revisit every module, email template, and interview script whenever a new opportunity arises.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <h3>Live Speaking Drills</h3>
+            <p>Practice real-time pitches, meeting responses, and group discussions in weekly guided sessions.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </span>
+            <h3>Career Advancement</h3>
+            <p>Build the executive polish, etiquette, and strategic mindset required for faster promotions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENTOR PROFILES (2 MENTORS) ===================== -->
+    <section class="section section-light" id="mentors">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Meet Your Trainers</span>
+          <h2 class="section-title">Learn From <span class="text-purple">Corporate Leaders</span></h2>
+          <p class="section-subtitle">
+            Get mentored by experienced HR directors, hiring managers, and executive communication coaches.
+          </p>
+        </div>
+
+        <div class="mentors-grid">
+          <!-- Mentor 1 -->
+          <article class="mentor-card">
+            <div class="mentor-photo-wrap">
+              <img src="assets/images/mentor-1.jpg" alt="Farhan Chowdhury — Founder and Lead Corporate Trainer" loading="lazy" />
+            </div>
+            <div class="mentor-info">
+              <span class="mentor-role">Founder &amp; Senior HR Strategy Trainer</span>
+              <h3>Farhan Chowdhury</h3>
+              <p>
+                9+ years leading corporate hiring, leadership coaching, and talent development for multinational teams. Has reviewed 15,000+ CVs and coached thousands into senior roles.
+              </p>
+              <div class="mentor-tags">
+                <span>CV Writing</span>
+                <span>Interviews</span>
+                <span>Leadership</span>
+              </div>
+              <div class="mentor-stats">
+                <span><strong>10,000+</strong> Professionals</span>
+                <span><strong>4.9★</strong> Rating</span>
+                <span><strong>9 Yrs</strong> Exp.</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mentor 2 -->
+          <article class="mentor-card">
+            <div class="mentor-photo-wrap">
+              <img src="assets/images/mentor-2.jpg" alt="Tasnim Jahan — Executive Communication &amp; Etiquette Coach" loading="lazy" />
+            </div>
+            <div class="mentor-info">
+              <span class="mentor-role">Executive Communication &amp; Etiquette Coach</span>
+              <h3>Tasnim Jahan</h3>
+              <p>
+                7+ years coaching executives, managers, and graduates on public speaking, boardroom presence, business writing, and corporate etiquette across global organizations.
+              </p>
+              <div class="mentor-tags">
+                <span>Public Speaking</span>
+                <span>Presentations</span>
+                <span>Etiquette</span>
+              </div>
+              <div class="mentor-stats">
+                <span><strong>6,500+</strong> Professionals</span>
+                <span><strong>5.0★</strong> Rating</span>
+                <span><strong>7 Yrs</strong> Exp.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS / TESTIMONIALS ===================== -->
+    <section class="section section-tinted" id="reviews">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Learner Reviews</span>
+          <h2 class="section-title">What Our <span class="text-purple">Professionals</span> Say</h2>
+          <p class="section-subtitle">
+            Rated 4.9 out of 5.0 across 2,400+ verified reviews from job seekers and corporate leaders.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “After revamping my resume with Skill Giant’s CV Masterclass, I received 4 interview calls in two weeks and secured a senior analyst role with a 40% salary jump.”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar">RA</span>
+              <div>
+                <strong>Rafi Ahmed</strong>
+                <span>Senior Business Analyst</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card featured-review">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “The Art of Speaking course completely transformed how I present to senior leadership. I feel calm, structured, and genuinely confident in every boardroom meeting now.”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar">SI</span>
+              <div>
+                <strong>Sadia Islam</strong>
+                <span>Assistant Brand Manager</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Practical email templates, realistic mock interview drills, and spotless corporate etiquette tips. Worth every dollar for anyone serious about growing their career.”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar">TH</span>
+              <div>
+                <strong>Tanvir Hasan</strong>
+                <span>Operations Lead</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT US FORM ===================== -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="contact-info-panel">
+            <span class="section-eyebrow eyebrow-light">Contact Us</span>
+            <h2>Have a Question? Let’s Talk About <span class="text-lavender">Your Goals</span></h2>
+            <p>Reach out for course guidance, team enrollment, or free career counseling. Our team responds within 24 hours.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <strong>+880 1700-000000</strong>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <strong>hello@skillgiant.com</strong>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Office</span>
+                  <strong>Banani, Dhaka 1213, Bangladesh</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g., Alex Morgan" autocomplete="name" required />
+                <span class="field-error" id="fullNameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+880 1XXX-XXXXXX" autocomplete="tel" required />
+                <span class="field-error" id="phoneError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required />
+                <span class="field-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="courseInterest">Interested Category</label>
+                <select id="courseInterest" name="courseInterest">
+                  <option value="CV &amp; Resume Writing">CV &amp; Resume Writing</option>
+                  <option value="Communication &amp; Speaking">Communication &amp; Speaking</option>
+                  <option value="Interview Mastery">Interview Mastery</option>
+                  <option value="Leadership &amp; Management">Leadership &amp; Management</option>
+                  <option value="Corporate Presentations">Corporate Presentations</option>
+                  <option value="Corporate Etiquette">Corporate Etiquette</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your learning goals or ask a question..." required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              ✓ Thank you! Your message has been sent. Our team will get back to you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                <rect x="2" y="2" width="24" height="24" rx="8" fill="url(#brandGradFooter)" />
+                <path d="M17.5 10.2C16.8 9.4 15.6 9 14.1 9C11.9 9 10.4 10.1 10.4 11.7C10.4 13.4 11.9 14.1 14.2 14.6C16.5 15.1 18 15.9 18 17.6C18 19.4 16.3 20.5 13.9 20.5C12.1 20.5 10.6 19.9 9.7 18.8" stroke="#FBFBFB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <defs>
+                  <linearGradient id="brandGradFooter" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6F2DBD" />
+                    <stop offset="1" stop-color="#A663CC" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">Skill<span>Giant</span></span>
+          </a>
+          <p>Empowering professionals with CV writing, executive communication, interview mastery, and corporate leadership skills.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#courses">All Courses</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#mentors">Mentors</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Tracks</h4>
+          <ul>
+            <li><a href="#courses" data-footer-filter="cv">CV Writing</a></li>
+            <li><a href="#courses" data-footer-filter="speaking">Communication</a></li>
+            <li><a href="#courses" data-footer-filter="interview">Interviews</a></li>
+            <li><a href="#courses" data-footer-filter="leadership">Leadership</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p class="newsletter-desc">Subscribe for new course releases, free workshops, and career tips.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Your email address" aria-label="Newsletter email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Skill Giant. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== COURSE ENROLL DIALOG ===================== -->
+  <dialog class="enroll-dialog" id="enrollDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-inner">
+      <button type="button" class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+      <span class="section-eyebrow">Course Enrollment</span>
+      <h3 id="dialogTitle">Course Title</h3>
+      <div class="dialog-meta" id="dialogMeta"></div>
+      <p class="dialog-desc">Enter your details below to reserve your seat. Our admissions team will send payment and cohort access details shortly.</p>
+      <form id="enrollForm" class="enroll-form">
+        <div class="form-group">
+          <label for="enrollName">Full Name</label>
+          <input type="text" id="enrollName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="enrollPhone">Phone Number</label>
+          <input type="tel" id="enrollPhone" placeholder="+880 1XXX-XXXXXX" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Enrollment</button>
+        <div class="form-success" id="enrollSuccess" hidden>
+          ✓ Enrollment request received! Our team will reach out shortly.
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
